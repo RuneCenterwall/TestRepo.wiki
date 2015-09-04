@@ -1,7 +1,7 @@
-Time plan
+# Time plan
 
-Week 36:
-Layout list
-Class list
-Solution flow chart
+**Week 36:**
+* Layout list
+* Class list
+* Solution flow chart
 
